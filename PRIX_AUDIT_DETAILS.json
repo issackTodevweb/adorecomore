@@ -1,0 +1,249 @@
+{
+  "audit": {
+    "date": "2026-01-28",
+    "titre": "Audit de Cohérence des Prix - Adore Comores",
+    "statut": "COMPLETE - 3 corrections appliquées",
+    "total_pages_verifiees": 7,
+    "total_fichiers_modifies": 1,
+    "total_incohérences_detectees": 3,
+    "total_incohérences_corrigees": 3
+  },
+  "corrections_appliquees": [
+    {
+      "id": 1,
+      "fichier": "components/Packages.vue",
+      "type": "Prix package",
+      "element": "Saveurs de la Grande Comore",
+      "avant": "160€",
+      "apres": "680€",
+      "difference": "520€",
+      "lignes": [35, 36],
+      "impact_economique": "-520€ de perte apparente par client",
+      "statut": "CORRIGE"
+    },
+    {
+      "id": 2,
+      "fichier": "components/Packages.vue",
+      "type": "Prix package",
+      "element": "Les Incontournables des Comores",
+      "avant": "80€",
+      "apres": "1475€",
+      "difference": "1395€",
+      "lignes": [44, 45],
+      "impact_economique": "-1395€ de perte apparente par client",
+      "statut": "CORRIGE"
+    },
+    {
+      "id": 3,
+      "fichier": "components/Packages.vue",
+      "type": "Prix package",
+      "element": "Les Îles de la Lune",
+      "avant": "50€",
+      "apres": "2280€",
+      "difference": "2230€",
+      "lignes": [52, 53],
+      "impact_economique": "-2230€ de perte apparente par client",
+      "statut": "CORRIGE"
+    }
+  ],
+  "references_officielles": {
+    "packages": {
+      "source": "i18n/locales/fr.json et en.json",
+      "section": "packages.packages[]",
+      "liste": [
+        {
+          "titre_fr": "Saveurs de la Grande Comore",
+          "titre_en": "Taste of Grande Comore",
+          "prix": "680",
+          "duree": "4 jours / 3 nuits",
+          "ligne_fr": 654,
+          "ligne_en": 695
+        },
+        {
+          "titre_fr": "Les Incontournables des Comores",
+          "titre_en": "Comoros Essentials",
+          "prix": "1475",
+          "duree": "8 jours / 7 nuits",
+          "ligne_fr": 670,
+          "ligne_en": 720
+        },
+        {
+          "titre_fr": "Les Îles de la Lune",
+          "titre_en": "Islands of the Moon",
+          "prix": "2280",
+          "duree": "12 jours / 11 nuits",
+          "ligne_fr": 689,
+          "ligne_en": 747
+        },
+        {
+          "titre_fr": "Exploration des Comores",
+          "titre_en": "Comoros Exploration",
+          "prix": "2600",
+          "duree": "15 jours / 14 nuits",
+          "ligne_fr": 708,
+          "ligne_en": 774
+        }
+      ]
+    },
+    "expeditions_karthala": {
+      "source": "i18n/locales/fr.json et en.json",
+      "section": "excursions.tours[]",
+      "liste": [
+        {
+          "titre": "Expédition Karthala; Sport",
+          "prix": "160",
+          "duree": "1 jour",
+          "ligne_fr": 371
+        },
+        {
+          "titre": "Expédition Karthala; Express",
+          "prix": "200",
+          "duree": "1 jour",
+          "ligne_fr": 394
+        },
+        {
+          "titre": "Expédition Karthala; Iron Man",
+          "prix": "100",
+          "duree": "1 jour",
+          "ligne_fr": 424
+        },
+        {
+          "titre": "Expédition Karthala; Découverte",
+          "prix": "150",
+          "duree": "2 jours",
+          "ligne_fr": 449
+        },
+        {
+          "titre": "Expédition Karthala; Exploration",
+          "prix": "200",
+          "duree": "2 jours",
+          "ligne_fr": 472
+        },
+        {
+          "titre": "Expédition Karthala; Grand Tour",
+          "prix": "160",
+          "duree": "2 jours",
+          "ligne_fr": 500
+        }
+      ]
+    },
+    "excursions": {
+      "source": "i18n/locales/fr.json et en.json",
+      "section": "excursions.tours[]",
+      "liste": [
+        {
+          "titre": "Légendes du Nord",
+          "prix": "80",
+          "type": "journée complète"
+        },
+        {
+          "titre": "Croix du Sud",
+          "prix": "80",
+          "type": "journée complète"
+        },
+        {
+          "titre": "Saveurs des Comores",
+          "prix": "60",
+          "type": "demi-journée"
+        },
+        {
+          "titre": "Capitales des Sultans",
+          "prix": "80",
+          "type": "journée complète"
+        },
+        {
+          "titre": "Sultans et Colonisateurs",
+          "prix": "80",
+          "type": "journée complète"
+        },
+        {
+          "titre": "Iconi l'Essentielle",
+          "prix": "50",
+          "type": "demi-journée"
+        },
+        {
+          "titre": "L'Âme de Moroni",
+          "prix": "50",
+          "type": "demi-journée"
+        },
+        {
+          "titre": "Observation des Dauphins & Snorkeling",
+          "prix": "60",
+          "type": "demi-journée"
+        }
+      ]
+    }
+  },
+  "pages_verifiees": [
+    {
+      "page": "Page d'accueil",
+      "composant": "components/Packages.vue",
+      "statut": "CORRIGE",
+      "details": "3 prix corrigés dans le teaser de forfaits"
+    },
+    {
+      "page": "Page d'accueil",
+      "composant": "components/Excursions.vue",
+      "statut": "OK",
+      "details": "Tous les prix cohérents avec i18n"
+    },
+    {
+      "page": "/ourtrip?type=packages",
+      "composant": "components/pages/PackagesPage.vue",
+      "statut": "OK",
+      "details": "Utilise directement i18n/locales (source maître)"
+    },
+    {
+      "page": "/ourtrip?type=excursions",
+      "composant": "components/pages/ExcursionsPage.vue",
+      "statut": "OK",
+      "details": "Utilise directement i18n/locales (source maître)"
+    },
+    {
+      "page": "Données maître (FR)",
+      "fichier": "i18n/locales/fr.json",
+      "statut": "OK",
+      "details": "Tous les prix corrects"
+    },
+    {
+      "page": "Données maître (EN)",
+      "fichier": "i18n/locales/en.json",
+      "statut": "OK",
+      "details": "Tous les prix corrects"
+    },
+    {
+      "page": "Service additionnel",
+      "composant": "components/AdoreExpressFlyer.vue",
+      "statut": "OK",
+      "details": "Prix service maritime - OK"
+    }
+  ],
+  "recommandations": [
+    {
+      "priorite": "HAUTE",
+      "action": "Utiliser UNIQUEMENT les données de i18n/locales pour tous les prix",
+      "raison": "Éviter les hardcoded values dans les composants Vue",
+      "impact": "Maintenance centralisée, single source of truth"
+    },
+    {
+      "priorite": "HAUTE",
+      "action": "Implémenter des tests automatisés pour vérifier la cohérence des prix",
+      "raison": "Détecter automatiquement les écarts entre composants et i18n",
+      "impact": "Prévention des futures incohérences"
+    },
+    {
+      "priorite": "MOYENNE",
+      "action": "Audit mensuel des prix affichés vs. prix de référence",
+      "raison": "Assurance qualité",
+      "impact": "Confiance des clients dans la tarification"
+    },
+    {
+      "priorite": "MOYENNE",
+      "action": "Documenter le processus de mise à jour des prix",
+      "raison": "Clarifier où et comment mettre à jour les prix",
+      "impact": "Réduction des erreurs humaines"
+    }
+  ],
+  "next_audit_recommended": "2026-02-28",
+  "contact_audit": "Vérification automatisée du site Adore Comores"
+}

@@ -1,0 +1,17 @@
+/* /assets/css/fonts.css */
+@font-face {
+  font-family: "Fontania";
+  src: url("/fonts/Fontania.otf") format("opentype");
+  /* font-weight: 400; */
+  /* font-style: normal; */
+  /* font-display: swap; */
+}
+
+/* Add additional weights if available */
+@font-face {
+  font-family: "FontaniaSwash";
+  src: url("/fonts/FontaniaSwash.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

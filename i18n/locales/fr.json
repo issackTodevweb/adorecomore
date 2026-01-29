@@ -1,0 +1,793 @@
+{
+  "common": {
+    "language": "Langue",
+    "english": "English",
+    "french": "Français"
+  },
+  "home": {
+    "whychoose": "POURQUOI CHOISIR ADORE COMORES ?",
+    "adore": "Chez Adore Comores, nous sommes bien plus qu'une simple agence de voyages — nous sommes des ambassadeurs passionnés de nos îles et des gardiens dévoués de leur avenir. Notre mission est d'être une véritable bénédiction pour les Comores et pour tous ceux que nous avons l'honneur d'accueillir.\nBasés à la Grande Comore et couvrant l'ensemble de l'archipel — y compris les îles magnifiques de Mohéli et Anjouan — nous proposons des expériences qui célèbrent la richesse, la beauté et la chaleur de la culture comorienne. Chaque voyage avec nous est soigneusement conçu pour être immersif, authentique et responsable.\nAvec \"L'écotourisme avec passion\" comme principe directeur, nous vous invitons à explorer des paysages à couper le souffle, à rencontrer une biodiversité rare et à profiter du rythme paisible de la vie insulaire — tout en contribuant à la préservation de ces trésors naturels et culturels pour les générations futures.\nVotre satisfaction est notre priorité absolue. Dès que vous entrez en contact avec nous, nous nous efforçons de vous offrir des expériences personnalisées et significatives qui reflètent vos intérêts et dépassent vos attentes.\nVoyagez avec le cœur. Découvrez les Comores avec Adore Comores.",
+    "Titre":"L' ÉCOTOURISME AVEC PASSION",
+    "button":"À PROPOS DE COMORES"
+  },
+  "navbar": {
+    "home": "ACCUEIL",
+    "about": "À PROPOS",
+    "ourTrip": "NOS VOYAGES",
+    "packages": "Forfaits",
+    "excursions": "Excursions",
+    "adoreComores": "Adore Comores",
+    "comoros": "Comores",
+    "gallery": "GALERIE",
+    "feedback": "COMMENTAIRES",
+    "clientFeedback": "Commentaires Clients",
+    "contactUs": "Contactez-nous"
+  },
+  "footer": {
+    "home": "Accueil",
+    "about": "À propos",
+    "ourTrip": "Nos voyages",
+    "packages": "Forfaits de voyage",
+    "contactUs": "Contactez-nous",
+    "details" : "Votre partenaire de voyage privilégié pour explorer les trésors cachés de l'archipel des Comores à travers des expériences authentiques et durables."
+  },
+  
+  "formulaireComs" : {
+    "titre": "VOS COMMENTAIRES SONT IMPORTANTS POUR NOUS",
+    "details":"Aidez-nous à améliorer votre expérience avec Adore Comores en partageant vos précieux commentaires.",
+    "basic":"Informations de base",
+    "clientName":"Nom du client *",
+    "GuideName" :"Nom du guide",
+    "tourName":"Nom et date du circuit *",
+    "ref":"Référence de réservation",
+    "experienceRate" : "Évaluez votre expérience",
+    "detailsRate" :"Veuillez noter chaque aspect de 1 (Médiocre) à 5 (Excellent)",
+    "booking":"Délai de réponse du bureau de réservation",
+    "clarity":"Clarté des informations",
+    "tour":"Points forts de l'itinéraire du circuit",
+    "duration":"Durée",
+    "tourGuide":"Connaissances du guide touristique",
+    "Helpfulness":"Utilité",
+    "time":"Gestion du temps",
+    "transport":"Confort de transport",
+    "Cleanliness":"Propreté",
+    "safety":"Sécurité",
+    "accomodation":"Service d'hébergement",
+    "money":"Rapport qualité-prix",
+    "overal":"Expérience globale *",
+    "additional_feedback":"Commentaires supplémentaires",
+    "question1":" Qu'avez-vous préféré dans votre voyage ?",
+    "placolder12":"Racontez-nous vos moments et expériences préférés....",
+    "question2":"Dans quels domaines pouvons-nous améliorer nos services ?",
+    "placolder13":"Faites-nous part de vos suggestions pour nous aider à mieux vous servir...",
+    "question3":"Comment avez-vous entendu parler d'Adore Comores pour la première fois et pourquoi avez-vous choisi de voyager avec nous ?",
+    "placolder14":"Parlez-nous de votre décision de choisir Adore Comores...",
+    "question4":"Voyageriez-vous à nouveau avec Adore Comores à l'avenir et nous recommanderiez-vous à d'autres personnes ?",
+    "placolder15":"Partagez votre avis sur votre expérience de voyage avec nous et recommandez-nous...",
+    "question5":"Commentaires généraux",
+    "placolder16":"Si vous souhaitez partager d'autres commentaires ou remarques...",
+    "button":"SOUMETTRE UN COMMENTAIRE"
+  },
+
+  "FeaturedReviews" : {
+    "GUEST_REVIEW": "AVIS DES CLIENTS",
+    "detailsGuest":"Découvrez ce que nos clients ont à dire sur leurs vacances aux Comores et nos services.",
+    "coms1" : "Nous avons cherché un endroit peu fréquenté par les touristes. Nous avons apprécié la gentillesse des habitants et la beauté de la nature. Nous voyagerons à nouveau avec Adore Comores, c'est certain. Merci pour ces vacances extraordinaires !",
+    "coms2" : "Étonnamment, nous avons pu visiter de nombreux sites pendant la durée du circuit. Adore Comores disposait d'un chauffeur sûr et calme. M. Fanja est un guide très expérimenté qui est capable de partager ses connaissances approfondies sur les sites du pays. Ils ont fait de leur mieux pour répondre à toutes les demandes des clients.",
+    "coms3" : "Moheli était magnifique et la visite de Karthala était exceptionnelle. Adore Comores dispose de guides très sympathiques et bien informés. Nous recommandons vivement Adore Comores.",
+    "morefeedback" :"PLUS DE COMMENTAIRES",
+    "choseUse" :"POURQUOI NOUS CHOISIR"
+  },
+    "FeaturedPhotos" : {
+    "PhotoTravellers" :"PHOTOS DES VOYAGEURS",
+    "detailsPT" :"Découvrez les Comores à travers les yeux de nos clients : voici quelques-uns de leurs moments les plus mémorables immortalisés en photos.",
+    "morePicture" :"PLUS DE PHOTOS",
+    "PhotoUse" :"PHOTOS DE NOUS",
+    "detailsPU" :"Découvrez notre univers : voici quelques moments tirés des aventures de notre équipe, des coulisses de notre travail et des lieux que nous aimons explorer."
+  },
+
+    "Package" : {
+    "ourpackage" : "NOS FORFAITS",
+    "details":"Découvrez les Comores comme jamais auparavant grâce à nos forfaits exclusifs de plusieurs jours, conçus pour vous offrir une expérience authentique alliant exploration et détente.",
+    "button":"PLUS DE FORFAITS",
+    "titre1":"Saveurs de la Grande Comore",
+    "titre2":"Les Incontournables des Comores",
+    "titre3":"Les Îles de la Lune",
+    "more":"PLUS",
+    "coms1" :"En seulement quatre jours, découvrez l'essence même de Grande Comore, la plus grande isla...",
+    "coms2" :"Plongez au cœur de l'archipel des Comores. Entre",
+    "coms3" :"Découvrez le caractère unique de l'archipel des Comores grâce à cette immersion"
+  },
+
+    "excursion" : {
+    "ourexcursion" : "NOS EXCURSIONS",
+    "details":"Partez à l'aventure grâce à nos excursions soigneusement sélectionnées, conçues pour vous faire découvrir les trésors cachés des Comores.",
+    "button":"PLUS D'EXCURSIONS",
+    "titre1":"Expédition Karthala; Sport – 1 Jour",
+    "titre2":"Légendes du Nord",
+    "titre3":"Excursion d'une journée à Iconi & Moroni",
+    "more":"PLUS",
+    "coms1" :"Votre aventure commence à 7 h avec un transfert depuis votre hôtel vers le village ...",
+    "coms2" :"Embarquez pour une journée d'aventure sur les routes spectaculaires du nord de Grande...",
+    "coms3" :"Commencez votre visite guidée de l'ancienne médina de Moroni à 9 h. Promenez-vous dans..."
+  },
+  "VideoSection" : {
+    "experience_comore" : "EXPERIENCE COMORES",
+    "details" : "A TRAVERS NOTRE VIDEO",
+    "connexion" : "Se Connecter"
+  },
+
+  "feedback" : {
+    "feedback" : "COMMENTAIRES ET AVIS DES CLIENTS",
+    "detailsFeedback" : "Découvrez ce que nos clients disent de leur expérience aux Comores et partagez votre propre avis.",
+    "GUEST_REVIEW" : "Avis des clients",
+    "share" : "Partagez vos commentaires",
+    "guests_say" :"Ce que disent nos clients",
+    "details_guest_say" : "Expériences réelles de voyageurs qui ont exploré les magnifiques îles Comores avec nous",
+    "coms1" : "Nous avons cherché un endroit peu fréquenté par les touristes. Nous avons apprécié la gentillesse des habitants et la beauté de la nature. Nous voyagerons à nouveau avec Adore Comores, c'est certain. Merci pour ces vacances extraordinaires !",
+    "coms2" : "Étonnamment, nous avons pu visiter de nombreux sites pendant la durée du circuit. Adore Comores disposait d'un chauffeur sûr et calme. M. Fanja est un guide très expérimenté qui est capable de partager ses connaissances approfondies sur les sites du pays. Ils ont fait de leur mieux pour répondre à toutes les demandes des clients.",
+    "coms3" : "Moheli était magnifique et la visite de Karthala était exceptionnelle. Adore Comores dispose de guides très sympathiques et bien informés. Nous recommandons vivement Adore Comores.",
+    "coms4" : "C'est mon deuxième voyage avec Adore Comores, un service toujours aussi agréable et professionnel.",
+    "coms5" : "La gentillesse des gens, la beauté de l'île, les guides anglophones d'Adore Comores et les excellents moyens de transport. Très bon service.",
+    "coms6" : "Nous avons apprécié le dîner au Citadale, les dauphins, les chauves-souris, les plages, les bateaux, les baobabs, les danses culturelles, la plongée avec tuba et les grottes.",
+    "coms7" : "Une nature exceptionnelle dans la région volcanique.",
+    "coms8" : "De belles plages et de beaux paysages.",
+    "coms9" : "J'ai tout apprécié dans ce voyage, l'histoire, la culture... Je ne demanderais rien de plus.",
+    "button" : "Partagez votre expérience"
+  },
+
+  "adore_express" : {
+    "presentation":"PRESENTATION",
+    "details_presentation":"Adore Comores Express a pour objectif d'être une bénédiction pour la population comorienne en créant un système de transport maritime sûr, fiable et confortable dans l'archipel. Nous facilitons et améliorons les liaisons quotidiennes entre les trois îles et renforçons leurs liens économiques et sociaux. Nos clients voyagent dans les meilleures conditions possibles et nous nous engageons à répondre à vos attentes et à faire en sorte que l'ensemble de votre voyage se déroule sans encombre.",
+    "disposal" :"À VOTRE SERVICE",
+    "information" :"Plus d'informations",
+    "Teams" :"NOTRE ÉQUIPE",
+    "coms1" :"Nous sommes une équipe multinationale, compétente et expérimentée dans de nombreux secteurs, avec des profils complets et variés, prête à répondre à vos besoins.",
+    "boat" : "NOTRE BATEAU",
+    "coms2" :"Le bateau à passagers le plus vendu au monde. Avec une capacité de 29 personnes, le Touring 36 offre un transport maritime sûr et efficace aux Comores.",
+    "postal_service" :"SERVICE POSTAL",
+    "coms3" :"Nous répondons aux besoins en matière de livraison de courrier et de colis à travers les îles. Nous assurons une livraison sécurisée et rapide entre toutes les destinations.",
+    "day_off" :"MERCREDI : JOUR DE CONGÉ",
+    "comoriens":"COMORIENS",
+    "oneWay":"ALLER SIMPLE",
+    "roundTrip": "ALLER-RETOUR",
+    "etrangers":"ÉTRANGERS",
+    "routes_comorians":"GCO ⇄ MWA; ANJ ⇄ MWA",
+    "routes_foreigners":"GCO ⇄ ANJ",
+    "age":"Age 0 - 2 ans: gratuit",
+    "infoAge":"Bagages adultes 20 kg, bagages enfants 10 kg (bagages à main 5 kg par personne)",
+    "shedule":"HORAIRE",
+    "child":"enfants",
+    "lundi":"Lundi",
+    "mardi":"Mardi",
+    "mercredi":"Mercredi",
+    "jeudi":"Jeudi",
+    "vendredi":"Vendredi",
+    "samedi":"Samedi",
+    "dimanche":"Dimanche",
+    "line":"Ligne"
+  },
+  "contact" : {
+    "intro" :"VOYONS COMMENT NOUS POUVONS VOUS AIDER ?",
+    "name":"Votre nom complet",
+    "email":"Votre adresse e-mail",
+    "phon":"Votre numéro de téléphone",
+    "subject":"Objet",
+    "message":"Message"
+  },
+  "excursions": {
+    "heroTitle": "NOS EXCURSIONS",
+    "heroSubtitle": "VENEZ TOMBER AMOUREUX !",
+    "introTitle": "Découvrez les Comores comme jamais auparavant",
+    "introP1": "Explorez la beauté naturelle et la riche culture de la Grande Comore, Mohéli et Anjouan à travers nos excursions guidées.",
+    "introP2": "Des paysages volcaniques aux villages traditionnels et aux plages tropicales, chaque circuit offre une expérience authentique.",
+    "introP3": "Dirigées par des experts locaux, nos excursions sont parfaites pour les amoureux de la nature, les familles et les aventuriers.",
+    "introP4": "Trouvez votre prochain voyage inoubliable ci-dessous !",
+    "bookNow": "Réserver",
+    "perPerson": "/par personne",
+    "minPax": "min",
+    "pax": "pax",
+    "highlights": "Au programme :",
+    "tours": [
+      {
+        "title": "Légendes du Nord",
+        "price": "80",
+        "minPax": "2",
+        "description": "Partez pour une journée complète de découverte sur les routes spectaculaires du nord de la Grande Comore. Ce circuit vous emmène le long de la côte nord de l'île, à la rencontre de paysages saisissants et de sites chargés de mystères.",
+        "highlights": [
+          "Le Trou du Prophète",
+          "La Mosquée Miraculeuse",
+          "Le Lac Salé",
+          "Et l'impressionnante formation volcanique connue sous le nom de Dos du Dragon"
+        ],
+        "details": [
+          "À chaque étape, laissez-vous captiver par les panoramas spectaculaires et les légendes locales qui entourent ces joyaux façonnés par l'histoire volcanique de l'île.",
+          "Savourez un déjeuner typique sous les majestueux baobabs, puis détendez-vous sur la magnifique plage de Maloudja, entre balade sur le sable fin et baignade dans les eaux turquoise.",
+          "Un moment de nature, de culture et de détente, avant de reprendre la route vers votre hôtel, la tête pleine de souvenirs."
+        ],
+        "images": [
+          "https://res.cloudinary.com/duu1gc5sf/image/upload/v1751304843/Grande-Comore_44__compressed_grfnjb.webp",
+          "https://res.cloudinary.com/duu1gc5sf/image/upload/v1751304876/IMG_0571_compressed_j92mu2.webp",
+          "https://res.cloudinary.com/duu1gc5sf/image/upload/v1751304863/IMG_0424_compressed_f4ljou.webp",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768820321/IMG_0663_lpvs5t.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768820308/Grande-Comore_48_pkhyf7.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768820308/4B0A6247_websize_busp8o.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768820310/Grande-Comore_49_inlmgs.jpg"
+        ]
+      },
+      {
+        "title": "Croix du Sud",
+        "price": "80",
+        "minPax": "2",
+        "description": "Partez pour une journée complète d'exploration du sud de la Grande Comore, au cœur de paysages spectaculaires et d'une riche histoire culturelle.",
+        "highlights": [],
+        "details": [
+          "Depuis Moroni, vous prendrez la route vers le sud en longeant la côte pour découvrir les merveilles naturelles et patrimoniales de cette région authentique.",
+          "Votre première halte vous permettra d'admirer l'impressionnante coulée de lave de Singani, témoignage puissant de l'activité volcanique de l'île. Vous visiterez ensuite la ville de Foumbouni, ancienne capitale du sultanat du sud, riche en traditions et en récits historiques.",
+          "Vous poursuivrez jusqu'à la plage de Chindini, où les pêcheurs locaux mettent leurs barques à l'eau pour rejoindre les autres îles de l'archipel. Une occasion parfaite pour une promenade en bord de mer et une immersion dans la vie quotidienne des habitants.",
+          "Le déjeuner est prévu au village de Ndrouani, dans un cadre paisible et convivial. L'après-midi, vous partirez à la découverte de la ville historique d'Iconi, ancienne capitale du sultanat de Bambao, véritable joyau du patrimoine comorien, avant de retourner à votre hôtel en fin de journée."
+        ],
+        "images": [
+          "https://res.cloudinary.com/duu1gc5sf/image/upload/v1751305509/IMG_1150_compressed_ikdhh2.webp",
+          "https://res.cloudinary.com/duu1gc5sf/image/upload/v1751305508/IMG_1140_compressed_lif8vq.webp",
+          "https://res.cloudinary.com/duu1gc5sf/image/upload/v1751305509/IMG_1082_compressed_a3n4ry.webp",
+          "https://res.cloudinary.com/duu1gc5sf/image/upload/v1751305512/IMG_1146_compressed_y1kvyk.webp",
+          "https://res.cloudinary.com/duu1gc5sf/image/upload/v1751305512/IMG_1162_compressed_r8hrv4.webp",
+          "https://res.cloudinary.com/duu1gc5sf/image/upload/v1751305516/IMG_1183_compressed_awfbop.webp",
+          "https://res.cloudinary.com/duu1gc5sf/image/upload/v1751305522/IMG_1199_compressed_x0jaj2.webp",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1769065741/WhatsApp_Image_2026-01-20_at_17.12.30_qyseoc.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1769065738/WhatsApp_Image_2026-01-20_at_17.12.33_jrirsl.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1769065737/WhatsApp_Image_2026-01-20_at_17.12.14_jnqe3h.jpg"
+        ]
+      },
+      {
+        "title": "Saveurs des Comores – Cuisine et Culture chez l'Habitant",
+        "price": "60",
+        "minPax": "2",
+        "description": "Demi-journée immersive au cœur de la gastronomie et des traditions comoriennes. Plongez dans la richesse de la culture comorienne à travers une expérience authentique chez l'habitant, mêlant cuisine traditionnelle et rituels de beauté ancestraux.",
+        "highlights": [
+          "Madaba (feuilles de manioc mijotées dans du lait de coco)",
+          "Ndrovi ya nazi (bananes vertes au poisson et lait de coco)",
+          "Pilao (riz épicé à la viande)",
+          "Mkatre foutra (pain frit au lait de coco)"
+        ],
+        "details": [
+          "La cuisine comorienne est une fusion subtile d'influences africaines, arabes, indiennes et françaises, offrant une palette de saveurs intenses et d'arômes épicés. Les plats sont généreusement parfumés avec de la cardamome, de la cannelle, du curcuma, du clou de girofle et de la vanille, et souvent préparés avec du lait de coco frais.",
+          "Mais cette demi-journée ne se limite pas à la cuisine. Vous aurez également l'opportunité unique de découvrir les secrets de beauté des femmes comoriennes, transmis de génération en génération.",
+          "Observez et échangez autour de l'utilisation du bois de santal, traditionnellement râpé et mélangé à de l'eau pour créer un masque de beauté naturel utilisé pour purifier et parfumer la peau.",
+          "Participez à la préparation du henné, utilisé lors des cérémonies et occasions spéciales, et apprenez comment il est appliqué selon les coutumes locales.",
+          "Un moment de partage, d'authenticité et de découverte, qui vous plongera dans l'intimité du quotidien comorien – entre gastronomie, art de vivre et traditions."
+        ],
+        "images": [
+          "https://res.cloudinary.com/duu1gc5sf/image/upload/v1751305002/Moheli_47__compressed_ybgnlk.webp",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768888313/20220517_122049_bouien.jpg",
+          "https://res.cloudinary.com/duu1gc5sf/image/upload/v1751305004/Moheli_51__compressed_zfc7wh.webp",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768888313/20220509_120706_u6klie.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768888311/20220517_122522_vz9gnb.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768888310/20220512_121945_sgbm98.jpg"
+        ]
+      },
+      {
+        "title": "Capitales des Sultans – Excursion d'une journée à Iconi & Moroni",
+        "price": "80",
+        "minPax": "2",
+        "description": "Partez pour une journée immersive à la découverte des anciennes capitales comoriennes. Commencez par Iconi, ancien siège du sultanat de Bambao, niché au pied d'un cône volcanique spectaculaire. Une courte ascension vous mène au sommet de la colline fortifiée, témoin de l'histoire poignante des femmes d'Iconi.",
+        "highlights": [],
+        "details": [
+          "Vous visiterez le palais du sultan Kaviri Djewé, bâti en pierre de corail, les bangwe traditionnels, et le paisible lac Marabou, havre naturel bordé de mangroves, sous le regard du Mont Karthala.",
+          "Après un déjeuner inclus, cap sur Moroni pour une visite guidée de la médina. Arpentez ses ruelles aux influences arabes, découvrez ses mosquées, ses marchés animés, et imprégnez-vous des senteurs d'épices, de fruits tropicaux et de poissons frais.",
+          "Inclus : montée sur la colline d'Iconi, visite du palais du sultan, lac Marabou, médina de Moroni, mosquée, marchés, déjeuner.",
+          "Retour à votre hôtel vers 16h30."
+        ],
+        "images": [
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768888847/4B0A4064_websize_1_vmxmih.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768888849/4B0A4036_websize_qoyjrz.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768888849/4B0A6782_websize_hg8ppo.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768888847/4B0A4012_websize_j0h7yr.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768888850/4B0A6674_websize_mrnexl.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768888850/4B0A6902_websize_pko3gj.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768888849/4B0A4164_websize_lrkeeq.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768888856/DJI_0017_websize_bbvhzk.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768888851/4B0A6633_websize_qxlmk4.jpg"
+        ]
+      },
+      {
+        "title": "Sultans et Colonisateurs – Excursion d'une journée à Iconi et Nyumbadjou",
+        "price": "80",
+        "minPax": "2",
+        "description": "Partez pour une journée immersive entre nature, histoire coloniale et patrimoine culturel comorien. Depuis votre hôtel, vous emprunterez la route vers le sud pour rejoindre les pentes du majestueux Mont Karthala. Une agréable marche à travers la forêt tropicale vous permettra d'observer oiseaux, chauves-souris et une végétation luxuriante.",
+        "highlights": [],
+        "details": [
+          "Vous atteindrez ensuite le village abandonné de Nyumbadjou, ancien centre de sciage de bois à l'époque coloniale française. Aujourd'hui silencieux, il conserve les vestiges de maisons en pierre et de jardins plantés il y a plus de cent ans. Le site offre un panorama spectaculaire sur les forêts verdoyantes et l'océan Indien.",
+          "Vous redescendrez ensuite vers la côte pour rejoindre Iconi, l'une des plus anciennes cités du pays. Marquée par l'histoire des sultanats, de la colonisation et du commerce maritime, Iconi vous accueille dans une maison traditionnelle pour un déjeuner comorien typique, en toute convivialité.",
+          "L'après-midi se poursuit par une visite guidée des ruines du dernier palais du sultan, de la mosquée centrale, des bangwe – espaces communautaires emblématiques – et du lac Marabou, un havre de paix bordé de mangroves.",
+          "Inclus : randonnée forestière à Nyumbadjou, visite du village colonial, déjeuner traditionnel à Iconi, circuit historique (palais du sultan, mosquée, bangwe, lac Marabou).",
+          "Retour à votre hôtel prévu vers 16h00."
+        ],
+        "images": [
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768889201/DJI_0144_nehf1r.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768889201/Company-van-Iconi_larxvt.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768889200/4B0A4554_bdmawt.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768889199/4B0A4530_dfj6og.jpg"
+        ]
+      },
+      {
+        "title": "Iconi l'Essentielle – Visite pédestre d'une demi-journée",
+        "price": "50",
+        "minPax": "2",
+        "description": "Commencez votre matinée par un court briefing avant de quitter votre hôtel en direction du sud, à travers Moroni, pour rejoindre Iconi — l'une des plus anciennes villes des Comores, riche d'un passé marqué par les sultanats, la traite, le colonialisme et la pêche.",
+        "highlights": [],
+        "details": [
+          "À votre arrivée, vous visiterez les vestiges du palais du sultan, témoignage d'un passé royal prestigieux. Vous entamerez ensuite une randonnée de deux heures jusqu'au bord du cratère d'Iconi. De là, profitez de vues spectaculaires sur l'océan, le village en contrebas et la silhouette imposante du Mont Karthala.",
+          "Après la descente, poursuivez avec une courte balade à travers le village. Vous découvrirez les bangwe, lieux traditionnels de rassemblement, puis rejoindrez le lac salé Marabou, havre de calme bordé de mangroves.",
+          "Ce parcours sera également l'occasion d'échanger avec les habitants et de s'imprégner de la vie locale.",
+          "Retour à Moroni prévu aux alentours de 12h00."
+        ],
+        "images": [
+          "https://res.cloudinary.com/duu1gc5sf/image/upload/v1751304346/Ngazidja-Koimbe_SaltLake_Mangroves-Drone-TravelStyle_1_compressed_w1oo0a.webp",
+          "https://res.cloudinary.com/duu1gc5sf/image/upload/v1751304341/Ngazidja_Koimbe-Palace_Ruins-TravelStyle_compressed_edhhqb.webp",
+          "https://res.cloudinary.com/duu1gc5sf/image/upload/v1751304339/IMG_1155_compressed_hqsh4d.webp",
+          "https://res.cloudinary.com/duu1gc5sf/image/upload/v1751304337/IMG_1105_compressed_lugnbu.webp",
+          "https://res.cloudinary.com/duu1gc5sf/image/upload/v1751304319/4B0A6774_websize_compressed_xz6q4v.webp"
+        ]
+      },
+      {
+        "title": "L'Âme de Moroni – Visite pédestre d'une demi-journée",
+        "price": "50",
+        "minPax": "2",
+        "description": "Commencez votre visite guidée de la vieille médina de Moroni à 09h00. Flânez dans les ruelles étroites aux allures orientales, bordées de cafés pittoresques, d'échoppes traditionnelles et imprégnées de senteurs d'épices.",
+        "highlights": [],
+        "details": [
+          "Vous croiserez les habitants vêtus de leurs magnifiques tenues traditionnelles, reflet vivant de la culture comorienne.",
+          "Faites une halte au musée de Moroni pour retracer l'histoire passionnante de l'île, des sultanats à la colonisation, jusqu'à l'indépendance.",
+          "À 10h00, poursuivez par une immersion dans les marchés locaux. Entre fruits tropicaux, épices parfumées et étals de poissons frais, laissez-vous emporter par une ambiance haute en couleurs et en saveurs.",
+          "Retour à votre hôtel prévu vers 12h00, marquant la fin de l'excursion."
+        ],
+        "images": [
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768889498/4B0A4191_par857.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768889498/4B0A4155_hzpmxy.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768889497/4B0A4082_jkye6i.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768889497/4B0A4164_hkvjjo.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768889496/4B0A4099_bnflym.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768889496/4B0A4042_wcyfuc.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768889496/4B0A4129_hftzfy.jpg"
+        ]
+      },
+      {
+        "title": "Observation des dauphins & snorkeling – Excursion en bateau d'une demi-journée",
+        "price": "60",
+        "minPax": "2",
+        "description": "Préparez-vous pour une aventure maritime inoubliable au large de la Grande Comore. Le départ se fait à 07h00 depuis la plage d'Itsandra, où vous retrouverez votre guide et le capitaine du bateau.",
+        "highlights": [],
+        "details": [
+          "Partez en mer à la recherche des dauphins et profitez du spectacle fascinant de bancs de dauphins nageant et bondissant en parfaite harmonie autour de vous. En chemin, admirez les poissons volants traversant la surface de l'eau, et savourez la vue imprenable sur la côte comorienne, dominée par la silhouette majestueuse du Mont Karthala.",
+          "La sortie se poursuit par une session de snorkeling dans des eaux cristallines, à la découverte des récifs colorés et de la vie sous-marine.",
+          "Une matinée magique en pleine mer vous attend."
+        ],
+        "images": [
+          "https://res.cloudinary.com/duu1gc5sf/image/upload/v1751304056/Ngazidja_water-dolphins_14_compressed_omdtb5.webp",
+          "https://res.cloudinary.com/duu1gc5sf/image/upload/v1751304054/Ngazidja_water-dolphins_12_compressed_essehi.webp"
+        ]
+      },
+      {
+        "title": "Expédition Karthala; Sport – 1 Jour",
+        "price": "160",
+        "minPax": "2",
+        "description": "Le Mont Karthala est le cœur géologique des Comores. Formé au fil des millénaires par des éruptions violentes, il s'élève majestueusement de l'océan Indien à une hauteur imposante de 2 361 mètres au-dessus du canal du Mozambique. La caldeira de ce volcan actif plonge de plus de 300 mètres, là où un lac de lave bouillonnait autrefois. Ressentir la chaleur du noyau du volcan tout en contemplant un horizon infini d'eaux azurées est une expérience inoubliable.",
+        "highlights": [
+          "Atteindre le sommet du mont lors d'une aventure de trekking passionnante",
+          "Découvrir la faune et la flore de la région, entre arbres de girofle, cannelle et plantes médicinales",
+          "Traverser une immense caldeira et observer un cratère à l'intérieur du cratère"
+        ],
+        "details": [
+          "Catégorie : Karthala Sport – Sentier de Convalescence (12 km ; 700m de dénivelé)",
+          "L'aventure commence à 07h00 avec un transfert depuis votre hôtel vers le village de Mvouni. De là, un véhicule 4x4 vous emmènera jusqu'à 1 600 mètres. Il vous restera alors 6 km et 700 mètres de dénivelé pour atteindre le sommet.",
+          "Une fois au sommet, vous ferez le tour du cratère, offrant une vue panoramique sur la montagne et l'île. À l'intérieur du cratère, vous découvrirez les pentes boisées et des évents de vapeur, toujours actifs. Vous profiterez ensuite d'un déjeuner pique-nique avant de continuer à explorer le bord du cratère et la caldeira.",
+          "Vous redescendrez ensuite vers le véhicule pour un retour prévu à 17h00.",
+          "Articles personnels à emporter : Une veste et des gants, car les températures au sommet seront d'environ 15°C durant la journée ; Des encas selon vos envies ; Des chaussures de randonnée adaptées",
+          "Ce qui est inclus : Nourriture et eau ; Transport ; Guide"
+        ],
+        "images": [
+          "https://res.cloudinary.com/duu1gc5sf/image/upload/v1751304621/20210825_070745_compressed_qayrqk.webp",
+          "https://res.cloudinary.com/duu1gc5sf/image/upload/v1751304622/Grande-Comore_1__compressed_fvpw8m.webp",
+          "https://res.cloudinary.com/duu1gc5sf/image/upload/v1751304623/Grande-Comore_3__compressed_fc9xrf.webp",
+          "https://res.cloudinary.com/duu1gc5sf/image/upload/v1751304625/Grande-Comore_14__compressed_uhcuev.webp",
+          "https://res.cloudinary.com/duu1gc5sf/image/upload/v1751304629/Grande-Comore_15__compressed_ipxtlp.webp"
+        ]
+      },
+      {
+        "title": "Expédition Karthala; Express – 1 Jour",
+        "price": "200",
+        "minPax": "2",
+        "description": "Le Mont Karthala est le cœur spirituel et géologique des Comores. Formé au cours de millénaires par des éruptions violentes, il s'élève majestueusement des profondeurs de l'océan Indien à une hauteur imposante de 2 361 mètres au-dessus du canal du Mozambique. La caldeira de ce volcan actif plonge à plus de 300 mètres de profondeur, là où un lac de lave bouillonnait autrefois. Ressentir la chaleur et la puissance du cœur du volcan tout en contemplant un horizon infini d'eaux azurées est une expérience inoubliable.",
+        "highlights": [
+          "Atteindre le sommet du mont lors d'une aventure excitante",
+          "Profitez de vues époustouflantes sur l'océan Indien depuis le point culminant des Comores",
+          "Traverser une immense caldeira, avec une vue sur un cratère à l'intérieur du cratère"
+        ],
+        "details": [
+          "Catégorie : Karthala Express – Excursion Sommet 4×4 d'une journée (1 km ; 50m de dénivelé)",
+          "L'aventure commence à 07h00 avec un transfert depuis le point de départ vers le village de Mvouni pour une randonnée guidée jusqu'au sommet du Mont Karthala. Un trajet de 2h30 en 4x4 vous emmène à travers la forêt tropicale et les hauteurs du Karthala jusqu'au cratère.",
+          "À la fin de la piste, vous suivrez un sentier facile pour entrer dans la caldeira ou marcher le long du bord du cratère à 2 361 m d'altitude. Au sommet, vous ferez le tour du cratère, offrant une vue imprenable sur la montagne et l'île. À l'intérieur, vous pourrez observer les pentes boisées et explorer le bassin avec ses évents de vapeur toujours actifs.",
+          "Ensuite, profitez d'un déjeuner pique-nique. Continuez à explorer le bord du cratère et la caldeira avant de redescendre vers le véhicule pour un retour à l'hôtel à 15h00.",
+          "Articles personnels à emporter : Une veste et des gants, car les températures au cratère seront d'environ 15°C ; Des encas selon vos envies ; Des chaussures de randonnée adaptées",
+          "Ce qui est inclus : Nourriture et eau ; Transport ; Guide"
+        ],
+        "images": [
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768889902/DJI_0169_qg6pdq.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768889901/DJI_0170_paxdo3.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768889901/DJI_0176_vk9lj9.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768889894/DJI_0201_pseb0a.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768889878/4B0A4503_f3osva.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768889878/DJI_0097_fdfgoh.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768889877/4B0A4356_xks0y8.jpg"
+        ]
+      },
+      {
+        "title": "Expédition Karthala; Iron Man – 1 Jour",
+        "price": "100",
+        "minPax": "2",
+        "description": "Le Mont Karthala est le cœur géologique des Comores. Formé au cours de millénaires par des éruptions violentes, il s'élève majestueusement des profondeurs de l'océan Indien à une hauteur imposante de 2 361 mètres au-dessus du canal du Mozambique. La caldeira de ce volcan actif plonge de plus de 300 mètres, là où un lac de lave bouillonnait autrefois. Ressentir la chaleur et la puissance du cœur du volcan tout en contemplant un horizon infini d'eaux azurées est une expérience inoubliable.",
+        "highlights": [
+          "Atteindre le sommet du mont lors d'une aventure de trekking excitante et exigeante",
+          "Découvrir la faune et la flore locales, entre arbres de girofle, cannelle et plantes médicinales",
+          "Profiter de vues imprenables sur l'immensité de l'océan Indien depuis le point culminant des Comores",
+          "Traverser une immense caldeira, avec une vue sur un cratère à l'intérieur du cratère"
+        ],
+        "details": [
+          "Catégorie : Karthala Iron Man – Sentier de Mvouni (30 km ; 2 000 m de dénivelé)",
+          "Votre aventure commence par un transfert depuis votre hôtel à 05h30 en voiture vers le village de Mvouni, situé à 400 mètres d'altitude, où débutera votre randonnée guidée jusqu'au sommet du Mont Karthala. Cette expéditions exigeante couvre 30 km et comporte un dénivelé de 2 000 mètres.",
+          "Au sommet, vous ferez le tour du cratère, offrant des vues spectaculaires sur la montagne et l'île. À l'intérieur du cratère, vous observerez les pentes boisées et explorerez le bassin, où de nombreux évents de vapeur actifs sont encore présents. Profitez d'un déjeuner pique-nique au bord du cratère avant de redescendre vers le village de Mvouni pour un retour à votre hôtel à 17h00.",
+          "Articles personnels à emporter : Une veste et des gants, car les températures au cratère seront d'environ 12°C ; Des encas selon vos envies ; Des chaussures de randonnée adaptées",
+          "Ce qui est inclus : Nourriture et eau ; Transport ; Guide"
+        ],
+        "images": [
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768906888/Ngazidja_Karthala-Hike_Landscape_Plains_Forest-TravelStyle_58_egdjrc.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768906890/Ngazidja_Karthala-Hike_Landscape_Plains_Forest-TravelStyle_38_xv71nd.jpg"
+        ]
+      },
+      {
+        "title": "Expédition Karthala; Découverte – 2 Jours",
+        "price": "150",
+        "minPax": "2",
+        "description": "Le Mont Karthala est le cœur spirituel et géologique des Comores. Formé au cours de millénaires par des éruptions violentes et enflammées, le Karthala s'élève majestueusement des profondeurs de l'océan Indien, atteignant une hauteur de 2 361 mètres au-dessus du canal du Mozambique. La caldeira de ce volcan actif plonge de plus de 300 mètres, là où un lac de lave bouillonnait autrefois. Ressentir la chaleur et la puissance du cœur du volcan, tout en contemplant un horizon infini d'eaux azurées, est une expérience inoubliable qui restera gravée dans votre mémoire.",
+        "highlights": [
+          "Atteindre le sommet du mont lors d'une aventure de trekking exaltante",
+          "Découvrir la faune et la flore locales, y compris des arbres de girofle, de cannelle et des plantes médicinales",
+          "Vivre des couchers et levers de soleil inoubliables depuis le point culminant des Comores",
+          "Traverser une immense caldeira avec une vue sur un cratère à l'intérieur du cratère",
+          "Profiter d'un déjeuner pique-nique, d'un dîner autour d'un feu de camp et d'un petit-déjeuner le matin dans un cadre exceptionnel"
+        ],
+        "details": [
+          "Catégorie : Karthala Découverte – Sentier de Mvouni (30 km ; 2 000 m de dénivelé)",
+          "L'aventure commence par un transfert à 07h00 depuis votre hôtel vers le village de Mvouni, situé à 400 mètres d'altitude, où commence votre randonnée guidée vers le sommet du Mont Karthala. Cette expéditions couvre 30 km et implique un dénivelé de 2 000 mètres, culminant au sommet où vous profiterez de vues spectaculaires sur la montagne et l'île.",
+          "Au sommet, explorez le bord du cratère et descendez dans la caldeira pour observer le cratère dans le cratère, en admirant les gaz chauds qui s'élèvent du sol. Vous camperez sur ce site extraordinaire, où vous vivrez l'immensité de l'océan Indien et la beauté sans pareille de ce paysage volcanique.",
+          "Le lendemain, après avoir profité du lever du soleil, d'un petit-déjeuner pique-nique et d'un déjeuner copieux, vous commencerez la descente vers le village de Mvouni et retournerez à votre hôtel à 17h00.",
+          "Articles personnels à emporter : Une veste et des gants, car les températures la nuit descendent à environ 8°C ; Des encas selon vos envies ; Une lampe de poche ou une lampe frontale ; Des chaussures de randonnée adaptées",
+          "Ce qui est inclus : Nourriture et eau (déjeuner pique-nique, dîner du soir, petit-déjeuner) ; Transport ; Guide ; Équipement de camping (tente, matelas de sol)"
+        ],
+        "images": [
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768890193/IMG_1725_gm6hmb.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768890189/IMG_1843_aomrwt.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768890185/Ngazidja_Karthala-Camping_Cooking_Tent_Landscape_Night-TravelStyle_14_xzkt8i.jpg"
+        ]
+      },
+      {
+        "title": "Expédition Karthala; Exploration – 2 Jours Sentier de Convalescence, Camping",
+        "price": "200",
+        "minPax": "2",
+        "description": "Le Mont Karthala est le cœur spirituel et géologique des Comores. Formé au fil de millénaires par des éruptions volcaniques violentes, ce majestueux volcan s'élève des profondeurs de l'océan Indien à une hauteur impressionnante de 2 361 mètres, dominant le canal du Mozambique. La caldeira de ce volcan actif plonge à plus de 300 mètres, où un lac de lave bouillonnait autrefois. Ressentir la puissance brute de la montagne tout en contemplant l'horizon sans fin des eaux azurées est une expérience inoubliable.",
+        "highlights": [
+          "Atteindre le sommet de la montagne lors d'une aventure de trekking exaltante",
+          "Découvrir la faune et la flore locales, y compris des arbres de girofle, de cannelle et des plantes médicinales",
+          "Vivre des couchers et levers de soleil inoubliables depuis le point culminant des Comores",
+          "Traverser une immense caldeira avec une vue sur un cratère à l'intérieur du cratère",
+          "Profiter d'un déjeuner pique-nique, d'un dîner autour d'un feu de camp et d'un petit-déjeuner sur le bord du cratère"
+        ],
+        "details": [
+          "Catégorie : Karthala Exploration – Sentier de Convalescence (12 km ; 700m de dénivelé)",
+          "Votre aventure commence par un transfert à 07h00 depuis votre hôtel vers le village de Mvouni, point de départ de votre ascension du Mont Karthala. Un véhicule 4x4 vous emmène jusqu'à 1 600 mètres d'altitude, laissant les 6 km restants et 700 mètres de dénivelé à parcourir à pied jusqu'au sommet.",
+          "Une fois au sommet, vous explorerez le bord du cratère, offrant une vue imprenable sur la montagne et l'île. À l'intérieur de la caldeira, vous traverserez le bassin pour observer les pentes forestières et les nombreux évents de vapeur encore actifs.",
+          "Vous campez sur le bord du cratère, où vous profiterez du coucher et du lever du soleil, tout en étant entouré par le paysage volcanique imposant et la vaste étendue de l'océan Indien.",
+          "Le lendemain, après un petit-déjeuner pique-nique, vous continuerez à explorer le bord du cratère et la caldeira. Ensuite, vous descendrez vers le véhicule pour le retour, avec un déjeuner pique-nique à Convalescence avant de revenir au village de Mvouni à 16h00 pour votre retour à l'hôtel.",
+          "Articles personnels à emporter : Une veste et des gants, car les températures la nuit descendent à environ 12°C ; Des encas selon vos envies ; Une lampe de poche ou une lampe frontale pour la nuit ; Des chaussures de randonnée adaptées",
+          "Ce qui est inclus : Équipement de camping (tente et sac de couchage) ; Nourriture et eau (déjeuner pique-nique, dîner du soir, et petit-déjeuner) ; Transport (véhicule 4x4) ; Guide ; Frais d'acces au village"
+        ],
+        "images": [
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768890367/20210825_101722_enpz6v.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768890382/IMG_1808_q5scli.jpg",
+          "https://res.cloudinary.com/duu1gc5sf/image/upload/v1751305002/Moheli_47__compressed_ybgnlk.webp"
+        ]
+      },
+      {
+        "title": "Expédition Karthala ; Grand Tour – 2 Jours Par le Sentier de Bahani",
+        "price": "160",
+        "minPax": "2",
+        "description": "Le Mont Karthala est le cœur spirituel et géologique des Comores. Né de millénaires d'éruptions volcaniques, ce géant naturel s'élève depuis les profondeurs de l'océan Indien jusqu'à 2 361 mètres d'altitude. Sa caldeira impressionnante, profonde de plus de 300 mètres, abritait autrefois un lac de lave. Se tenir au bord de ce cratère, face à l'immensité azur de l'horizon, est une expérience que vous n'oublierez jamais.",
+        "highlights": [
+          "Gravir le point culminant des Comores dans une aventure sportive intense",
+          "Découverte de grottes volcaniques, champs de lave et flore locale",
+          "Vues imprenables au coucher et lever du soleil depuis le sommet",
+          "Exploration de la vaste caldeira et de ses évents de vapeur",
+          "Nuit en camping avec dîner autour du feu et petit-déjeuner au sommet"
+        ],
+        "details": [
+          "Catégorie : Grand Tour Karthala – Départ de Bahani (38 km ; 2000 m de dénivelé)",
+          "Départ de votre hôtel à 07h00 en direction du village de Bahani (532 m) pour débuter une randonnée guidée vers le sommet du volcan. Le sentier traverse d'abord la forêt dense jusqu'à la grotte du Capitaine Dubois, puis se poursuit vers le lac Hantsongoma, en empruntant d'anciens champs de lave.",
+          "Tout au long de l'ascension, vous profiterez de vues panoramiques sur l'île et les eaux turquoise de l'océan Indien. Au sommet, explorez le bord du cratère, descendez dans la caldeira pour observer les pentes boisées et les évents de vapeur encore actifs.",
+          "Installez votre campement pour une nuit magique au bord du cratère. Le lendemain matin, admirez un lever de soleil inoubliable avant de redescendre tranquillement par le même sentier. Une pause déjeuner pique-nique est prévue avant le retour à votre hôtel vers 16h00.",
+          "À prévoir : Une veste chaude et des gants (température nocturne autour de 12°C) ; Snacks selon vos préférences ; Lampe frontale ou torche ; Bonnes chaussures de randonnée",
+          "Inclus : Transport aller-retour depuis votre hôtel ; Matériel de camping (tente et sac de couchage) ; Repas : déjeuner pique-nique, dîner, petit-déjeuner ; Guide de montagne expérimenté ; Frais d'accès au village"
+        ],
+        "images": [
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768890801/20210825_070718_ogxejn.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768890801/Karthala_forest_hiker_pli9cy.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768890823/IMG_1838_fdbkj4.jpg"
+        ]
+      }
+    ]
+  },
+  "about": {
+    "heroTitle": "À PROPOS",
+    "heroSubtitle": "Découvrez l'histoire d'Adore Comores et l'archipel secret que nous appelons notre maison",
+    "aboutAdore": "À propos d'Adore Comores",
+    "aboutAdoreIntro": "Chez Adore Comores, chaque voyage est une invitation à découvrir un trésor encore préservé : l'archipel des Comores, ses paysages intacts, ses traditions vivantes et sa biodiversité exceptionnelle. Créée en 2020, notre agence est née d'une passion profonde pour ces îles uniques, et d'une vision claire : faire des Comores une destination de référence en matière d'écotourisme responsable, au service à la fois des voyageurs et des communautés locales.",
+    "ourMotto": "Notre Devise",
+    "motto": "L'écotourisme avec passion",
+    "ourCoreValues": "Nos Valeurs Fondamentales",
+    "coreValues": "Passion - Professionnalisme - Qualité - Esprit d'équipe - Durabilité - Intégrité - Amour  ",
+    "humanStoryTitle": "Une Histoire Personnelle Inspirante",
+    "humanStoryP1": "Adore Comores a été fondée en 2020 par Jon Hildebrandt : un Américain, né au Kenya, qui a passé la majeure partie de sa vie en Afrique de l'Est. Il est arrivé aux Comores en 2014 pour travailler comme pilote, vivant sur l'île d'Anjouan. En 2016, il s'est installé à Mohéli, où il a géré le Mohéli Laka Lodge pendant 4 ans, contribuant à améliorer la visibilité des Comores et l'expérience des clients au lodge.",
+    "humanStoryQuote": "Passionné par le désir de faire une différence, en 2020, Jon s'est installé à Grande Comore pour créer Adore Comores - une entreprise avec une mission sincère : être une bénédiction pour le peuple des Comores et ses visiteurs en construisant une offre d'écotourisme prospère et durable.",
+    "humanStoryP4":"Jon et sa famille étaient tombés amoureux du pays et avaient été touchés par l'incroyable potentiel touristique qui pouvait enrichir les visiteurs et être une bénédiction pour la nation. Mais la beauté et le mystère des îles restaient largement cachés et inaccessibles en raison d'un manque d'infrastructures, d'informations et de soutien.",
+    "humanStoryP3": "Jon a réuni une équipe de personnalités passionnées et talentueuses, ainsi que des professionnels internationaux expérimentés, qui partagent son amour pour les îles et son engagement à les faire briller, tout en préservant ce qui les rend si spéciales. Ensemble, NOUS ADORONS LES COMORES !",
+    "ourMission": "Notre Mission",
+    "missionTitle": "Être une bénédiction pour le peuple des Comores en développant un secteur de l'écotourisme prospère et un service de transport maritime sûr et fiable.",
+    "missionDescription": "Notre mission est de soutenir le développement de notre pays par le biais d'un tourisme éthique, durable et centré sur l'humain. Nous offrons à nos clients des services aux normes internationales, tout en promouvant les ressources locales et en encourageant la préservation de la culture et du patrimoine naturel. Adore Comores Express répond à un besoin critique de transport sûr et fiable pour les Comoriens et les visiteurs.",
+    "ourVision": "Notre Vision",
+    "visionDescription": "Nous aspirons à voir les Comores reconnues comme un joyau de l'écotourisme mondial :",
+    "visionPoint1": "Un lieu où la culture est célébrée",
+    "visionPoint2": "Où la nature est respectée",
+    "visionPoint3": "Et où chaque voyage laisse une empreinte positive",
+    "visionFooter": "Nous voulons être perçus comme une entreprise qui œuvre avec intégrité, respect et passion, tout en construisant des partenariats durables, en valorisant ses employés, et en s'engageant pour un tourisme qui a du sens.",
+    "ourServices": "Nos Services",
+    "servicesDescription": "Nous concevons et organisons des expériences sur mesure à travers les trois îles principales : Grande Comore, Mohéli et Anjouan.",
+    "service1": "Excursions thématiques",
+    "service2": "Circuits éco-responsables",
+    "service3": "Voyages personnalisés",
+    "service4": "Séjours culturels et immersifs",
+    "service5": "Forfaits tout compris (hébergement, transport, activités)",
+    "servicesFooter": "Chaque itinéraire est pensé pour vous offrir authenticité, confort et émerveillement, tout en soutenant l'économie locale.",
+    "whatSetsUsApart": "Ce Qui Fait Notre Différence",
+    "differentiator1": "Une expertise locale inégalée",
+    "differentiator2": "Des guides natifs passionnés",
+    "differentiator3": "Une approche humaine et respectueuse",
+    "differentiator4": "Un engagement fort pour l'écotourisme",
+    "differentiator5": "Des valeurs incarnées au quotidien",
+    "closingStatement": "Adore Comores est plus qu'un tour opérateur : C'est une passerelle entre le monde et un archipel rare, un acteur du changement, une entreprise portée par l'amour du pays et la volonté d'en faire un modèle de tourisme responsable.",
+    "aboutComoros": "À propos des Comores",
+    "comorosTitle": "Les Comores – L'archipel secret de l'océan Indien",
+    "comorosIntro": "Imaginez un coin du monde encore préservé, où le temps semble ralentir, où la nature règne en maîtresse, et où chaque sourire croisé raconte une histoire millénaire. Bienvenue aux Comores, un archipel d'une beauté rare, posé entre l'Afrique de l'Est, Madagascar et le large de l'océan Indien. Ici, pas de tourisme de masse ni de villes trépidantes. Ce sont les plages vierges, les volcans majestueux, les forêts tropicales et la richesse culturelle qui vous accueillent.",
+    "archipelagoTitle": "Un archipel entre terre, feu et mer",
+    "archipelagoIntro": "Les Comores sont composées de quatre îles volcaniques :",
+    "grandeComoreTitle": "Grande Comore (Ngazidja)",
+    "grandeComoreDesc": "la plus grande, dominée par le Mont Karthala, un volcan actif qui offre des paysages lunaires et des randonnées inoubliables.",
+    "moheliTitle": "Mohéli (Mwali)",
+    "moheliDesc": "la plus sauvage, est un joyau de biodiversité classé réserve marine, parfaite pour les amoureux de la nature.",
+    "anjouanTitle": "Anjouan (Ndzuwani)",
+    "anjouanDesc": "surnommée l'île aux parfums, séduit par ses plantations d'ylang-ylang et ses montagnes verdoyantes.",
+    "mayotteTitle": "Mayotte (Maore)",
+    "mayotteDesc": "administrée par la France, complète le tableau avec ses lagons somptueux.",
+    "archipelagoFooter": "Les plages de sable blanc bordées de cocotiers, les fonds marins colorés et les villages traditionnels font de chaque île une aventure unique.",
+    "historyTitle": "Une histoire fascinante de sultanats et de métissages",
+    "historyP1": "Peuplé depuis plus de 1 000 ans, l'archipel a vu passer des navigateurs bantous, des marchands arabes, des pirates perses et même des navigateurs asiatiques. Ce mélange a donné naissance à une société métissée, profondément musulmane, hospitalière et riche en traditions.",
+    "historyP2": "Du XVe au XIXe siècle, les îles étaient gouvernées par plusieurs sultanats indépendants. Certains palais, comme ceux de Mutsamudu ou Iconi, témoignent encore de ce passé majestueux. Les Comores sont devenues un protectorat français au XIXe siècle, puis un État indépendant en 1975 (à l'exception de Mayotte).",
+    "historyP3": "Cette histoire complexe a façonné une identité forte et plurielle.",
+    "biodiversityTitle": "Une biodiversité exceptionnelle et protégée",
+    "biodiversityIntro": "Les Comores sont un paradis écologique, où cohabitent des espèces rares et des paysages variés.",
+    "onLandTitle": "La faune terrestre inclut :",
+    "onLandDesc": "des chauves-souris frugivores géantes (emblème de Mohéli), des lémuriens, et une multitude d'oiseaux endémiques.",
+    "inSeaTitle": "Côté mer :",
+    "inSeaDesc": "on retrouve des tortues marines, des raies manta, des dauphins, des baleines et… le cœlacanthe !",
+    "coelacanthTitle": "Le Cœlacanthe Légendaire",
+    "coelacanthP1": "Ce poisson préhistorique, longtemps considéré comme éteint, a été redécouvert au large des côtes des Comores en 1938. C'est un véritable fossile vivant et emblème national. Vivant à des profondeurs de 200 à 300 mètres, vous ne verrez probablement pas ces créatures dans leur habitat naturel, mais le musée national a une exposition exceptionnelle où vous pouvez en apprendre davantage sur leur histoire et leur cycle de vie.",
+    "coelacanthTitle2":"Parc National de Mohéli",
+    "coelacanthP2": "Le Parc National de Mohéli a été créé pour la première fois en 2001 en tant que l'une des premières aires marines protégées de l'océan Indien. Couvrant maintenant plus de 400 kilomètres carrés de terre et d'océan, le parc protège d'importants habitats de récifs coralliens, une vie marine riche et des espèces terrestres uniques. En 2021, l'île entière de Mohéli a été reconnue par l'UNESCO comme la Réserve de Biosphère Mwali, témoignage de l'écologie unique et importante de l'île !",
+    "spicesTitle": "Terre d'épices, de parfums et de saveurs",
+    "spicesP1": "Les Comores sont surnommées \"les îles aux parfums\", et ce n'est pas un hasard. L'archipel est l'un des plus grands producteurs mondiaux d'ylang-ylang, dont les fleurs odorantes sont distillées pour créer des huiles essentielles très prisées en parfumerie. On y cultive également la vanille, le clou de girofle, la cannelle, la muscade ou encore la cardamome, qui parfument aussi bien les marchés que la cuisine locale.",
+    "spicesP2": "Côté assiette, la gastronomie comorienne est une explosion de saveurs métissées. Influencée par les cultures africaines, arabes, indiennes et françaises, elle se compose principalement de poissons frais, de viandes mijotées, de bananes vertes, de manioc, et de légumes locaux. Le tout est sublimé par les épices, les herbes fraîches et le lait de coco.",
+    "spicesP3": "Le riz, bien que très présent dans l'alimentation, est importé et accompagne la majorité des repas. Il est souvent servi avec des sauces parfumées ou des plats en bouillon.",
+    "mustTryTitle": "À goûter absolument :",
+    "dish1": "Langouste grillée aux épices",
+    "dish2": "Poulet massalé",
+    "dish3": "Madaba (feuilles de manioc cuites au lait de coco)",
+    "dish4": "Pilao (riz parfumé avec cardamome, cannelle et girofle)",
+    "drinksDesc": "Accompagné d'un jus frais de gingembre, bissap, ou baobab !",
+    "cultureTitle": "Une culture riche et des traditions vibrantes",
+    "cultureP1": "La vie comorienne est rythmée par la musique, la danse et les rites traditionnels. Le plus emblématique est le Grand Mariage, ou Anda, une cérémonie impressionnante mêlant coutumes, musique traditionnelle et échanges communautaires. Il représente un rite de passage important dans la vie sociale.",
+    "cultureP2": "Le Twarab, musique d'influence swahilie et arabe, accompagne souvent ces fêtes. Les femmes portent des salouvas colorées, les hommes des kandous et coiffes brodées (kofia), dans une ambiance de partage et de respect.",
+    "footballTitle": "Les Cœlacanthes : Une fierté nationale",
+    "footballDesc": "Le football est la passion nationale. L'équipe nationale, appelée \"Les Cœlacanthes\", a su unir le peuple autour d'un rêve : briller sur la scène africaine. Leur qualification historique pour la Coupe d'Afrique des Nations 2021 a marqué un tournant dans la fierté et la visibilité du pays à l'international.",
+    "whyVisitTitle": "Pourquoi visiter les Comores ?",
+    "reason1": "Pour vivre une expérience authentique, loin du tourisme de masse",
+    "reason2": "Pour explorer une nature brute et préservée",
+    "reason3": "Pour découvrir une culture métissée, riche et accueillante",
+    "reason4": "Pour goûter à une cuisine exotique et parfumée",
+    "reason5": "Pour plonger dans un univers marin d'exception, à la rencontre du cœlacanthe",
+    "practicalInfoTitle": "Infos pratiques",
+    "bestTimeTitle": "Meilleure période",
+    "bestTime": "De mai à octobre (saison sèche)",
+    "languagesTitle": "Langues",
+    "languages": "Comorien (Shikomori), Français, Arabe",
+    "currencyTitle": "Monnaie",
+    "currency": "Franc comorien (KMF), euro largement accepté",
+    "airportsTitle": "Aéroports principaux",
+    "airports": "Moroni (Grande Comore), Mohéli, Anjouan",
+    "finalMessage": "Les Comores, c'est le charme discret d'un monde encore intact. Si vous cherchez une destination qui a une âme, du cœur, et une nature époustouflante, alors ne cherchez plus : vous venez de la trouver."
+  },
+  "packages": {
+    "heroTitle": "NOS FORFAITS",
+    "heroSubtitle": "EXPÉRIENCES DE VOYAGE COMPLÈTES",
+    "introTitle": "Découvrez les Comores à travers nos forfaits sur mesure",
+    "introP1": "Vivez le meilleur de l'archipel des Comores avec nos forfaits de voyage soigneusement conçus.",
+    "introP2": "Des escapades courtes aux aventures complètes d'île en île, chaque forfait offre des expériences authentiques.",
+    "introP3": "Nos forfaits incluent l'hébergement, les repas, les transferts et les excursions guidées pour un voyage sans souci.",
+    "introP4": "Choisissez votre aventure parfaite aux Comores ci-dessous !",
+    "introP5": "Prix basés sur deux personnes partageant la même chambre",
+    "bookNow": "Réserver maintenant",
+    "perPerson": "/par personne",
+    "basedOn": "base 2 personnes",
+    "days": "Jours",
+    "nights": "Nuits",
+    "included": "Inclus :",
+    "excluded": "Exclu :",
+    "whatToBring": "À prévoir dans vos bagages :",
+    "packages": [
+      {
+        "title": "Saveurs de la Grande Comore",
+        "Id" : "taste-grande-comore",
+        "duration": "4 Jours / 3 Nuits",
+        "price": "680",
+        "priceNote": "base 2 personnes",
+        "destination": "Grande Comore (Ngazidja)",
+        "accommodation": "Itsandra Beach Hotel, Moroni",
+        "description": "En seulement quatre jours, découvrez l'essentiel de la Grande Comore, la plus vaste île de l'archipel. Partez à la rencontre de légendes anciennes, de paysages volcaniques spectaculaires, de villages historiques et de la culture vibrante de Moroni. Chaque soir, détendez-vous dans le confort de l'hôtel Itsandra Beach, en bord de mer, où les couchers de soleil sur l'océan Indien ponctuent vos journées de découverte.",
+        "highlights": [
+          "Palais des Sultans, paysages volcaniques",
+          "Baignade au Trou du Prophète",
+          "Randonnée volcanique, exploration de la caldeira",
+          "Patrimoine culturel, artisanat local"
+        ],
+        "included": [
+          "Transferts aéroport (arrivée & départ)",
+          "3 nuits à l'Itsandra Beach Hotel (chambre vue mer)",
+          "Petits-déjeuners quotidiens, 2 déjeuners, 1 pique-nique",
+          "Excursions et visites guidées selon le programme",
+          "Véhicule privé avec chauffeur et guide francophone"
+        ],
+        "whatToBring": [
+          "Chaussures confortables pour la marche & chaussures de randonnée",
+          "Maillot de bain, crème solaire, chapeau",
+          "Veste légère ou coupe-vent pour les altitudes élevées",
+          "Appareil photo ou téléphone pour immortaliser vos souvenirs"
+        ],
+        "images": [
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768891362/Grande-Comore_50_tvtunz.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768891361/Grande-Comore_55_duhpon.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768891357/Grande-Comore_40_dranni.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768891356/Grande-Comore_45_vx47hi.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768891355/Grande-Comore_28_sc20jf.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768891354/4B0A6383_websize_dtxj4w.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768891354/Grande-Comore_25_ej2xfu.jpg"
+        ],
+        "liens" : [
+          "TasteofGrandeComore-4Days.pdf"
+        ]
+
+      },
+      {
+        "title": "Les Incontournables des Comores",
+        "duration": "8 jours / 7 nuits",
+        "price": "1475",
+        "priceNote": "base 2 personnes",
+        "destination": "Grande Comore & Mohéli",
+        "accommodation": "Itsandra Beach Hotel, Laka Lodge et Itsamia Bungalows",
+        "description": "Partez pour une immersion complète au cœur de l'archipel des Comores. Entre plages sauvages, forêts tropicales, volcans majestueux et patrimoine culturel riche, cet itinéraire vous propose une découverte unique de la Grande Comore et de l'île de Mohéli, véritable sanctuaire naturel classé Réserve de biosphère par l'UNESCO. Randonnées, observation des tortues marines, snorkeling, traditions locales et détente seront au programme de cette aventure inoubliable.",
+        "highlights": [
+          "Réserve de biosphère UNESCO Mohéli",
+          "Observation des tortues vertes",
+          "Expédition volcan Karthala",
+          "Snorkeling dans le parc marin"
+        ],
+        "included": [
+          "Vols domestiques Grande Comore – Mohéli aller-retour",
+          "Tous les transferts terrestres",
+          "Hébergement : 4 nuits à Itsandra Beach Hotel + 3 nuits à Mohéli (Laka Lodge & Itsamia)",
+          "Pension complète à Mohéli (Laka Lodge + dîner Itsamia)",
+          "Petit-déjeuner & déjeuners à Grande Comore",
+          "Excursions, randonnées, guides locaux",
+          "Frais de parc marin et communautaires"
+        ],
+        "images": [
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768891721/Moheli_7_qnb5fr.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768891720/Moheli_4_efrgdg.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768891720/Grande-Comore_21_i530yo.jpg"
+        ],
+        "liens" : [
+          "ComorosEssentials-8Days.pdf"
+        ]
+      },
+      {
+        "title": "Les Îles de la Lune",
+        "duration": "12 Jours / 11 Nuits",
+        "price": "2280",
+        "priceNote": "basé sur 2 personnes en partage",
+        "destination": "Grande Comore, Mohéli, Anjouan",
+        "accommodation": "Itsandra Beach Hotel (Grande Comore), Laka Lodge & Itsamia Community Bungalows (Mohéli), maisons d'hôtes simples à Anjouan",
+        "description": "Découvrez le caractère unique de l'archipel des Comores au cours de ce voyage immersif à travers ses trois principales îles : Grande Comore – paysages volcaniques et panoramas côtiers, Mohéli – nature sauvage et biodiversité marine (Réserve de biosphère UNESCO), Anjouan – forêts luxuriantes, cascades et traditions bien ancrées. Profitez de diverses expériences : randonnée, observation des tortues, plongée avec tuba, villes historiques et plages préservées.",
+        "highlights": [
+          "Les trois îles principales des Comores",
+          "Réserve de biosphère UNESCO Mohéli",
+          "Citadelle historique d'Anjouan et cascades",
+          "Expédition volcan Karthala"
+        ],
+        "included": [
+          "Vols domestiques : Grande Comore – Anjouan – Mohéli – Grande Comore",
+          "Tous les transferts aéroportuaires et terrestres",
+          "Hébergement : 4 nuits à Grande Comore, 4 nuits à Mohéli, 3 nuits à Anjouan",
+          "Pension complète à Mohéli",
+          "Petits déjeuners et déjeuners à Grande Comore et Anjouan",
+          "Visites guidées, randonnées, visites de villages",
+          "Frais d'accès au parc marin et à la communauté",
+          "Guides locaux professionnels tout au long du voyage"
+        ],
+        "excluded": [
+          "Activités optionnelles"
+        ],
+        "images": [
+          "https://res.cloudinary.com/dfefdjqbr/image/upload/v1769508802/WhatsApp_Image_2026-01-27_at_13.00.13_u9e4ny.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768891865/Anjouan_14_jzi5rq.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768891869/20220509_094405_s0jodu.jpg"
+        ],
+        "liens" : [
+          "IslandsoftheMoon-12Days.pdf"
+        ]
+      },
+      {
+        "title": "Exploration des Comores",
+        "duration": "15 Jours / 14 Nuits",
+        "price": "2600",
+        "priceNote": "base 2 personnes",
+        "destination": "Grande Comore, Anjouan et Mohéli",
+        "description": "Partez pour une aventure inoubliable à travers les îles Comores, où vous découvrirez des paysages spectaculaires, une biodiversité exceptionnelle et un riche patrimoine culturel. Laissez-vous envoûter par les plages désertes, les cratères volcaniques, les récifs coralliens et les forêts tropicales, tout en rencontrant des animaux fascinants tels que les lémuriens et les baleines. Ce circuit vous invite à explorer chaque recoin de l'archipel tout en prenant le temps de savourer les paysages et les parfums de la nature.",
+        "highlights": [
+          "Exploration complète des 3 îles",
+          "Temps prolongé pour la détente",
+          "Options d'expédition Karthala",
+          "Expériences de biodiversité marine"
+        ],
+        "included": [
+          "Vols domestiques (Grande Comore – Anjouan – Mohéli – Grande Comore)",
+          "Transferts aéroport et terrestres",
+          "Hébergement : 5 nuits à Grande Comore, 6 nuits à Mohéli, 3 nuits à Anjouan",
+          "Pension complète à Mohéli",
+          "Petits déjeuners et déjeuners à Grande Comore et Anjouan",
+          "Visites guidées, randonnées, visites de villages",
+          "Accès aux parcs marins et frais communautaires",
+          "Guides locaux professionnels tout au long du séjour"
+        ],
+        "excluded": [
+          "Activités optionnelles (plongée, kayak, randonnée, excursions en bateau)"
+        ],
+        "images": [
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768891992/2010-01-02_13.21.09_hk7blo.jpg",
+          "https://res.cloudinary.com/dflnckrc2/image/upload/v1768891992/AFD_Karthala_rfpdzk.jpg",
+          "https://res.cloudinary.com/duu1gc5sf/image/upload/v1751304886/Ngazidja_Mitsamiouli-Maloudja_bungalows_palm_bats_beach-sony-TravelStyle_1_compressed_tz3fgf.webp"
+        ],
+        "liens" : [
+          "ComorosExploration-5Days.pdf"
+        ]
+      }
+    ]
+  }
+}

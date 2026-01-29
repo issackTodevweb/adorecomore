@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+/* Google Translate fixes */
+.goog-te-gadget,
+.goog-te-banner-frame,
+.goog-te-combo {
+  display: none !important;
+}
+
+body {
+  top: 0px !important;
+  position: relative !important;
+}
+
+.goog-te-banner-frame.skiptranslate {
+  display: none !important;
+}
+
+body.goog-te-mrtl {
+  margin-top: 0px !important;
+}
+
+body.goog-te-mrtl .goog-te-ftab {
+  margin-top: 0px !important;
+}
+
+/* Remove any Google Translate top positioning */
+html {
+  margin-top: 0px !important;
+}
